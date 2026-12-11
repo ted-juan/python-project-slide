@@ -1,0 +1,1 @@
+.typein{display:inline-grid}.typein>*{grid-area:1/1}.typein-live{text-align:inherit}.typein-caret{vertical-align:-.12em;background:currentColor;width:2px;height:1em;margin-left:2px;animation:.8s step-end infinite typein-blink;display:inline-block}@keyframes typein-blink{50%{opacity:0}}
