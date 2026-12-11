@@ -1,0 +1,130 @@
+[
+  {
+    "source": "commons",
+    "out": "public/photos/pavlof.jpg",
+    "bytes": 205552,
+    "title": "2007 eruption of Pavlof Volcano (12998451653).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2007_eruption_of_Pavlof_Volcano_(12998451653).jpg",
+    "author": "USFWSAlaska",
+    "license": "Public domain",
+    "credit": "USFWSAlaska (Public domain), via Wikimedia Commons",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/closing.jpg",
+    "bytes": 297717,
+    "model": "gpt-image-2",
+    "prompt": "A peaceful landscape at dusk with a fault line and a distant volcano, seismic monitoring stations and an antenna quietly glowing, a sense of watchful protection. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/confusion.jpg",
+    "bytes": 218201,
+    "model": "gpt-image-2",
+    "prompt": "Two nearly identical spectrogram tiles side by side with a magnifying glass hovering between them, showing how hard they are to tell apart. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/cover.jpg",
+    "bytes": 247535,
+    "model": "gpt-image-2",
+    "prompt": "Wide panoramic landscape: a long tectonic fault scar cuts across green farmland toward a distant smoking stratovolcano; faint concentric seismic wave rings and a subtle glowing data grid float in the sky suggesting AI monitoring; keep the left 45 percent of the image mostly empty sky for a title. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/dilemma.jpg",
+    "bytes": 276887,
+    "model": "gpt-image-2",
+    "prompt": "A top-down map divided into two zones, a large crowd of tiny figures in one zone and a few figures in the other, a rescue helicopter and team hovering in the middle deciding where to go. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/forecast.jpg",
+    "bytes": 148406,
+    "model": "gpt-image-2",
+    "prompt": "A top-down map of a region with soft probability contour rings in terracotta fading outward, beside a simple wall calendar with three highlighted blocks for a day, a week and a month, like a weather forecast for aftershocks. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/infrasound.jpg",
+    "bytes": 194342,
+    "model": "gpt-image-2",
+    "prompt": "A volcano emitting invisible low-frequency sound waves drawn as wide arcs through the air, while a radar satellite in orbit scans the ground showing slight uplift of the volcano's flank. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/limits.jpg",
+    "bytes": 235868,
+    "model": "gpt-image-2",
+    "prompt": "Deep underground rock layers in cross-section with a hidden fault partly obscured by fog, water seeping, tiny gas bubbles rising, a scientist's flashlight beam only lighting a small part, conveying uncertainty. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/part01.jpg",
+    "bytes": 295551,
+    "model": "gpt-image-2",
+    "prompt": "Cut-away cross-section of the Earth's crust: two rock blocks slipping along a fault, the focus glowing, seismic waves radiating as rings to the surface where a small town sits. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/part02.jpg",
+    "bytes": 271614,
+    "model": "gpt-image-2",
+    "prompt": "Cut-away cross-section of a stratovolcano with a glowing magma chamber and conduit, a gentle gas plume rising, small monitoring stations on its flanks. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/pycsep.jpg",
+    "bytes": 151961,
+    "model": "gpt-image-2",
+    "prompt": "Three laboratory instruments side by side checking a model: a mechanical tally counter, a map with a target reticle over hotspots, and a bar chart of decreasing bars, clean scientific still life. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/reflection.jpg",
+    "bytes": 277657,
+    "model": "gpt-image-2",
+    "prompt": "A scientist at a desk in a monitoring room looking at several screens of waveforms and maps, one screen gently highlighted as an early signal worth investigating, calm night window. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/voissnet.jpg",
+    "bytes": 134016,
+    "model": "gpt-image-2",
+    "prompt": "A seismic waveform line flowing from left into a colorful spectrogram tile, then into three stacked neural network layers that sort it into seven small colored bins. Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  },
+  {
+    "source": "ai",
+    "out": "/home/ted/project/slides/python-project-slide-src/public/photos/warning.jpg",
+    "bytes": 263886,
+    "model": "gpt-image-2",
+    "prompt": "A seismometer station on a hillside recording a small first wave arriving ahead of a larger wave, with a city skyline in the distance and a phone receiving an alert icon (no text). Editorial flat illustration, soft paper texture, warm cream background (#FAF9F6), muted terracotta (#C85A32) and deep blue (#2B6CB0) accents, charcoal line work, calm and scientific, generous empty space, no text, no letters, no numbers, no logos, no watermarks",
+    "credit": "AI-generated image (gpt-image-2)",
+    "date": "2026-12-11"
+  }
+]
