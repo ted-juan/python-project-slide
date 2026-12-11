@@ -1,0 +1,84 @@
+/* Compact tables: seriph's default cell padding is too tall for dense slides */
+.slidev-layout td,
+.slidev-layout th {
+  padding-top: 0.3em;
+  padding-bottom: 0.3em;
+}
+/* Make class: text-sm / text-xs actually shrink body text and tables */
+.slidev-layout.text-sm :is(p, li, td, th, blockquote) { font-size: 0.95rem; line-height: 1.5; }
+.slidev-layout.text-xs :is(p, li, td, th, blockquote) { font-size: 0.8rem; line-height: 1.4; }
+
+/* "### Section · Subtitle" kicker above "## Title": a small muted breadcrumb, not a second heading,
+   so the slide title is clearly the biggest text (seriph styles h3 almost as large as h2). */
+.slidev-layout h3:has(+ h2) {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  opacity: 0.55;
+  margin-bottom: 0.15rem;
+}
+
+/* ===== Deck theme: cream editorial, terracotta = earthquake, blue = volcano ===== */
+:root { --cream:#faf9f6; --ink:#1f1d1a; --grey:#6b6860; --terra:#c85a32; --blue:#2b6cb0; --baby:#eaf4fc; }
+.slidev-layout { background: var(--cream); color: var(--ink); }
+.slidev-layout.default, .slidev-layout.center { padding: 2.2rem 3.4rem; }
+.slidev-layout h1 { font-family: 'Noto Serif','Noto Serif TC',serif; font-size: 2.15rem; font-weight: 700; line-height: 1.25; margin-bottom: 1.1rem; position: relative; padding-bottom: .5rem; }
+.slidev-layout h1::after { content:""; position:absolute; left:0; bottom:0; width:56px; height:4px; border-radius:2px; background: var(--terra); }
+.volcano h1::after { background: var(--blue); }
+.slidev-layout p, .slidev-layout li { font-size: 1.3rem; line-height: 1.6; }
+.slidev-layout h1 { color: var(--ink) !important; font-size: 2.4rem !important; }
+.slidev-layout.cover .cover-wrap, .slidev-layout.cover .cover-wrap * { color: var(--ink); }
+.slidev-layout.cover .cover-wrap h1 { font-size: 3.4rem !important; }
+.slidev-layout.cover .cover-wrap .eyebrow { color: var(--terra); }
+.slidev-layout.cover .cover-wrap .sub, .slidev-layout.cover .cover-wrap .sub * { color: var(--terra) !important; }
+.line p { margin: 0 !important; }
+
+/* cards */
+.card { background:#fff; border:1px solid #6b686018; border-radius:18px; padding:26px 30px; box-shadow:0 14px 34px #2b2b2b10; }
+.card h3 { font-size:1.55rem; font-weight:700; margin:0 0 .4rem; color: var(--terra); }
+.volcano .card h3 { color: var(--blue); }
+.card p { margin:.25rem 0; }
+.card.alt { background:#fbf3ee; }
+.volcano .card.alt { background: var(--baby); }
+.kpi { font-family:'Noto Serif','Noto Serif TC',serif; font-size:2.9rem; font-weight:700; color: var(--terra); letter-spacing:-.02em; line-height:1.2; margin-bottom:.6rem; }
+.volcano .kpi { color: var(--blue); }
+.line { display:flex; gap:.6rem; align-items:flex-start; margin:.5rem 0; }
+.line::before { content:""; flex:none; width:8px; height:8px; margin-top:.65em; border-radius:50%; background: var(--terra); }
+.volcano .line::before { background: var(--blue); }
+.claim { font-size:1.3rem; background:#fff; border-left:5px solid var(--terra); border-radius:0 12px 12px 0; padding:10px 18px; font-weight:700; box-shadow:0 10px 26px #2b2b2b0d; }
+.volcano .claim { border-left-color: var(--blue); }
+.fig { background:#fff; border:1px solid #6b686018; border-radius:18px; padding:14px; box-shadow:0 16px 40px #2b2b2b12; display:flex; align-items:center; justify-content:center; }
+.fig img { max-width:100%; max-height:100%; object-fit:contain; border-radius:8px; }
+.step { background:#fff; border:1px solid #6b686018; border-radius:18px; padding:22px 18px; box-shadow:0 14px 34px #2b2b2b10; text-align:center; position:relative; }
+.step b { display:inline-grid; place-items:center; min-width:44px; height:44px; padding:0 10px; border-radius:22px; background: var(--terra); color:#fff; font-size:1.1rem; margin-bottom:.6rem; }
+.volcano .step b { background: var(--blue); }
+.step span { display:block; font-size:1.4rem; font-weight:700; line-height:1.5; }
+.step em { display:block; font-size:1.15rem; font-style:normal; color: var(--grey); margin-top:.2rem; }
+.step:not(:last-child)::after { content:"→"; position:absolute; right:-26px; top:50%; transform:translateY(-50%); font-size:26px; color: var(--terra); }
+.volcano .step:not(:last-child)::after { color: var(--blue); }
+.tag { position:absolute; right:22px; bottom:22px; background:#fff; border-right:5px solid var(--terra); border-radius:12px; padding:10px 16px; box-shadow:0 10px 28px #2b2b2b1a; }
+.volcano .tag { border-right-color: var(--blue); }
+.tag b { font-size:1.8rem; color: var(--terra); margin-right:.6rem; }
+.volcano .tag b { color: var(--blue); }
+
+/* section break */
+.part-no { font-family:'Noto Serif',serif; font-size:6rem; font-weight:700; line-height:1; color: var(--terra); opacity:.18; }
+.volcano .part-no { color: var(--blue); }
+
+/* cover */
+.cover-wrap h1 { font-size:3rem; line-height:1.25; color: var(--ink); }
+.cover-wrap h1::after { display:none; }
+.eyebrow { display:inline-flex; align-items:center; gap:10px; padding:6px 14px; border-radius:999px; background:#ffffffd0; border:1px solid #c85a3233; font-size:.85rem; letter-spacing:.12em; color: var(--terra); font-weight:700; }
+.eyebrow::before { content:""; width:7px; height:7px; border-radius:50%; background: var(--terra); box-shadow:0 0 0 5px #c85a321a; }
+.team { display:inline-block; background:#ffffffd8; border-radius:999px; padding:10px 18px; box-shadow:0 12px 30px #2b2b2b14; }
+
+/* toc */
+.toc ol { padding-left:1.6rem; margin:0; }
+.toc li { font-size:1.15rem; line-height:1.55; border-bottom:1px solid #6b686014; padding:1px 0; }
+.refs p { font-size:1.15rem; border-bottom:1px solid #6b686014; padding:6px 0; margin:0; }
+
+/* content block sits in the optical middle under the title, not glued to the top */
+.slidev-layout.default { display: flex; flex-direction: column; }
+.slidev-layout.default > h1 + * { margin-top: auto !important; }
+.slidev-layout.default::after { content: ""; margin-top: auto; padding-bottom: 1.5rem; }
